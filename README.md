@@ -1,6 +1,6 @@
 Hi, I'm Giri 👋
 
-B.Tech CSE Student | Android Developer | Aspiring AI Engineer
+B.Tech CSE Student | Android Development | Aspiring AI Engineer
 
 I'm a Computer Science student passionate about building practical applications and exploring Artificial Intelligence.
 
@@ -12,7 +12,7 @@ What I'm Working On
 
 Tech Stack
 
-- Languages: Python, Java, Kotlin, JavaScript
+- Languages: Python, Java, Kotlin, JavaScript,pandas,numpy, pytorch
 - Development: Android, Jetpack Compose, HTML, CSS, React
 - Tools & Platforms: Git, GitHub, Firebase, VS Code
 
