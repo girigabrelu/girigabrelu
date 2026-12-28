@@ -1,40 +1,29 @@
-Hi, I'm Giri 👋
+# Giri Gabrelu
 
-B.Tech CSE Student | Android Development | Aspiring AI Engineer
+Computer Science & Engineering Undergraduate | AI/ML Enthusiast | Python | PyTorch | NumPy | Pandas | Kotlin | Firebase
 
-I'm a Computer Science student passionate about building practical applications and exploring Artificial Intelligence.
+I am a Computer Science & Engineering undergraduate interested in building useful software and growing toward AI/ML engineering. I am currently building Android and data-analysis projects while learning more about machine learning.
 
-What I'm Working On
+## Currently learning and building
 
-- Building Glorzen, an independent social platform.
-- Developing Android applications using Kotlin and Jetpack Compose.
-- Learning Python, Machine Learning and AI development.
+- Exploring AI/ML concepts and PyTorch.
+- Building Android experiences with Kotlin and Jetpack Compose.
+- Practicing data analysis with Python and working with Firebase.
 
-Tech Stack
+## Skills
 
-- Languages: Python, Java, Kotlin, JavaScript,pandas,numpy, pytorch
-- Development: Android, Jetpack Compose, HTML, CSS, React
-- Tools & Platforms: Git, GitHub, Firebase, VS Code
+**Used in public projects:** Python, NumPy, Pandas, Matplotlib, Seaborn, Kotlin, Jetpack Compose, Android Accessibility Services, JavaScript, React, and Vite.
 
-Connect With Me
+**Learning and exploring:** AI/ML, PyTorch, and Firebase.
 
-- Email: "girigabrelu04@gmail.com" (mailto:girigabrelu04@gmail.com)
-- LinkedIn: "Giri Gabrelu" (https://www.linkedin.com/in/giri-gabrelu-850917380/)
-- GitHub: "girigabrelu" (https://github.com/girigabrelu)
+## Featured projects
 
-Building, learning, and improving one project at a time.
+- **[DeepDive](https://github.com/girigabrelu/DeepDive)** — An Android voice-assistant prototype that combines Kotlin, Jetpack Compose, speech recognition, AI-provider integrations (Groq and Gemini), and Android Accessibility Services.
+- **[Student Performance Analytics](https://github.com/girigabrelu/Student-Performance-Analytics)** — A Jupyter notebook that creates synthetic student data with NumPy and analyzes attendance, marks, grades, and visualizations with Pandas, Matplotlib, and Seaborn. The generated data is synthetic; its correlations are not real-world evidence.
+- **[Glorzen landing page](https://github.com/girigabrelu/Glorzen-landing-page)** — A React and Vite website for the Glorzen product. This public repository contains the landing page, not the Android application source.
 
-<!--
-**girigabrelu/girigabrelu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Contact
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Email](mailto:girigabrelu04@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/giri-gabrelu-850917380/)
+- [GitHub](https://github.com/girigabrelu)
